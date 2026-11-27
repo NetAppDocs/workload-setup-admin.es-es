@@ -2,16 +2,62 @@
 sidebar: sidebar 
 permalink: whats-new.html 
 keywords: 'what"s new, features, new, release notes, enhancements, fixes' 
-summary: Conoce las novedades de las funciones de administración de Workload Factory, como las credenciales del proveedor de la nube, las mejoras de Codebox y mucho más. 
+summary: Consulta las nuevas funciones y mejoras de la administración de NetApp Workload Factory, incluidas las credenciales de los proveedores de nube y las actualizaciones de Codebox. 
 ---
-= Novedades en las funciones de administración de NetApp Workload Factory
+= Novedades en la administración de NetApp Workload Factory
 :allow-uri-read: 
 :icons: font
 :imagesdir: ./media/
 
 
 [role="lead"]
-Conoce las novedades de las funciones de administración de Workload Factory, como las credenciales del proveedor de la nube, las mejoras de Codebox y mucho más.
+Descubre las funciones de administración nuevas y mejoradas de NetApp Workload Factory, como las credenciales de los proveedores de nube y Codebox, para que puedas aprovechar las nuevas capacidades al configurar y gestionar Workload Factory.
+
+
+
+[[26-november-2026]]
+== 26 noviembre 2026
+
+
+
+[[edit-a-custom-dashboard-title-and-description]]
+=== Editar el título y la descripción de un panel personalizado
+
+Puedes editar el título y la descripción de un panel personalizado desde el catálogo de paneles o desde la vista de consola para que sigan siendo precisos a medida que el panel cambia. Ambos campos son obligatorios, y dos paneles pueden tener el mismo título.
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/manage-custom-dashboards.html["Aprende a gestionar los paneles personalizados"]
+
+
+
+[[associate-multiple-fsx-for-ontap-file-systems-with-a-link]]
+=== Asocia varios sistemas de archivos FSx for ONTAP con un enlace
+
+Ahora puedes asociar varios sistemas de archivos FSx for ONTAP a un enlace nuevo o ya existente en un único flujo de trabajo, en lugar de repetir la asociación para cada sistema de archivos. Puedes autenticar el enlace introduciendo las credenciales de ONTAP para cada sistema de archivos o aplicando las mismas credenciales a varios sistemas de archivos.
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/create-link.html["Descubre cómo asociar un enlace con los sistemas de archivos FSx for ONTAP"]
+
+
+
+[[26-november-2026]]
+== 26 noviembre 2026
+
+
+
+[[edit-a-custom-dashboard-title-and-description]]
+=== Editar el título y la descripción de un panel personalizado
+
+Puedes editar el título y la descripción de un panel personalizado desde el catálogo de paneles o desde la vista de consola para que sigan siendo precisos a medida que el panel cambia. Ambos campos son obligatorios, y dos paneles pueden tener el mismo título.
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/manage-custom-dashboards.html["Aprende a gestionar los paneles personalizados"]
+
+
+
+[[associate-multiple-fsx-for-ontap-file-systems-with-a-link]]
+=== Asocia varios sistemas de archivos FSx for ONTAP con un enlace
+
+Ahora puedes asociar varios sistemas de archivos FSx for ONTAP a un enlace nuevo o ya existente en un único flujo de trabajo, en lugar de repetir la asociación para cada sistema de archivos. Puedes autenticar el enlace introduciendo las credenciales de ONTAP para cada sistema de archivos o aplicando las mismas credenciales a varios sistemas de archivos.
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/create-link.html["Descubre cómo asociar un enlace con los sistemas de archivos FSx for ONTAP"]
 
 
 
